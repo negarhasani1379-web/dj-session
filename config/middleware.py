@@ -13,3 +13,7 @@ def get_user(request):
 class AuthenticationMiddleware(MiddlewareMixin):
     def process_request(self, request):
         request.user = SimpleLazyObject(lambda: get_user(request))
+
+class NewSessionMiddleWare(MiddlewareMixin):
+    pass
+
